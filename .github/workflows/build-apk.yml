@@ -1,0 +1,80 @@
+name: Build MotoVlog Beta Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-android-apk:
+    name: Compilar MotoVlogBeta.apk (Unity 6000.0.85f2 Android)
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Verificar Secret de Licença Unity
+        env:
+          HAS_ULF: ${{ secrets.UNITY_LICENSE != '' }}
+          HAS_CREDS: ${{ secrets.UNITY_EMAIL != '' && secrets.UNITY_PASSWORD != '' }}
+        run: |
+          if [ "$HAS_ULF" != "true" ] && [ "$HAS_CREDS" != "true" ]; then
+            echo "::error::Secret UNITY_LICENSE (ou UNITY_EMAIL + UNITY_PASSWORD) não configurado!"
+            echo "Acesse Settings -> Secrets and variables -> Actions neste repositório e crie o secret UNITY_LICENSE com o conteúdo do arquivo Unity_lic.ulf."
+            echo "Em seguida, clique em Actions -> Build MotoVlog Beta Android APK -> Run workflow."
+            exit 1
+          fi
+
+      - name: Liberar espaço em disco para build Android
+        uses: jlumbroso/free-disk-space@v1.3.1
+
+      - name: Baixar projeto do repositório
+        uses: actions/checkout@v4
+
+      - name: Restaurar cache da Library Unity
+        id: cache-restore
+        uses: actions/cache/restore@v4
+        with:
+          path: Library
+          key: Library-MotoVlogBeta-Android-6000.0.85f2-${{ hashFiles('Packages/packages-lock.json') }}
+          restore-keys: |
+            Library-MotoVlogBeta-Android-6000.0.85f2-
+
+      - name: Compilar APK na Unity 6 LTS
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
+        with:
+          targetPlatform: Android
+          unityVersion: auto
+          buildName: MotoVlogBeta
+          buildsPath: build
+          androidExportType: androidPackage
+          versioning: Custom
+          version: '0.1.0'
+          androidVersionCode: '1'
+          allowDirtyBuild: true
+
+      - name: Salvar cache da Library Unity
+        if: steps.cache-restore.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        timeout-minutes: 5
+        continue-on-error: true
+        with:
+          path: Library
+          key: ${{ steps.cache-restore.outputs.cache-primary-key }}
+
+      - name: Publicar MotoVlogBeta.apk nos Artefatos
+        uses: actions/upload-artifact@v4
+        with:
+          name: MotoVlogBeta-APK
+          path: build/**/*.apk
+          if-no-files-found: error
+          retention-days: 30

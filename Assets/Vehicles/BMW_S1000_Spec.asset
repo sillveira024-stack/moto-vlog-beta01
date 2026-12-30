@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b33ba563382b2653ba612b13f8e4085, type: 3}
+  m_Name: BMW_S1000_Spec
+  m_EditorClassIdentifier: 
+  id: 1
+  displayName: BMW S1000RR
+  categoryLabel: Superesportiva 1000cc
+  descriptionPtBr: Moto oficial do simulador MotoVlog Beta Brasil.
+  engineCc: 999
+  horsePower: 207
+  maxSpeedKmh: 299
+  massKg: 197
+  peakTorqueNm: 175.9
+  engineForceN: 4350
+  brakeForceN: 4900
+  maxSteerAngle: 32
+  maxLeanAngle: 43
+  wheelieTorqueN: 2200
+  wheelieTargetAngle: 46
+  suspensionTravel: 0.12
+  suspensionSpring: 28000
+  suspensionDamper: 3200
+  maxRpm: 14500
+  idleRpm: 1400
+  gearCount: 6
+  dirtGripMultiplier: 0.62
+  prefabResourcePath: Vehicles/BMW_S1000
+  audioPrefix: BMW_S1000

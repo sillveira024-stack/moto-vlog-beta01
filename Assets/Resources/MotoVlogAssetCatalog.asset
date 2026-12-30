@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 948bfff481d58daea3fadedd977dd7c5, type: 3}
+  m_Name: MotoVlogAssetCatalog
+  m_EditorClassIdentifier: 
+  officialIconTexture: {fileID: 2800000, guid: 74f4a19ba148e213900caa3c311bb084, type: 3}
+  officialIconNormal: {fileID: 2800000, guid: 948d3ca24ff11cbaf68f41d72e454bdb, type: 3}
+  unitySplashMark: {fileID: 2800000, guid: 5048730147595760ddd4527858f842f9, type: 3}
+  speedometerDial: {fileID: 2800000, guid: fc5abd6f438e12bbb4379117085749cc, type: 3}
+  motorcyclePrefabs:
+  - {fileID: 100000, guid: 7fdfb2cd31073b3d95cc8d0a889fb0f6, type: 3}
+  - {fileID: 100000, guid: 6116594c2f7316cc46e2446391a0f582, type: 3}
+  - {fileID: 100000, guid: 79ed9287f2f0130f96c83550285e854e, type: 3}
+  - {fileID: 100000, guid: 70d4c4bdd0acf1e13d0f435b6e122729, type: 3}
+  - {fileID: 100000, guid: 7782a15436ae80185d795efff5dcc15b, type: 3}
+  riderPrefab: {fileID: 100000, guid: 0928c774f629dde5c6697daa7ffa7fa8, type: 3}
+  policeCarPrefab: {fileID: 100000, guid: d510e89434d4177819b74907d95bf473, type: 3}
+  policeMotoPrefab: {fileID: 100000, guid: 9fab9eaa6a56d93cced0feb0b697634e, type: 3}
+  introIconStagePrefab: {fileID: 100000, guid: 28e65adc08bc886afe64ec8610b29248, type: 3}
+  skyDayMat: {fileID: 2100000, guid: 5e9856055957d134a3f04778660ae7ea, type: 2}
+  skySunsetMat: {fileID: 2100000, guid: 987802a52266ae4280c5262e33abae05, type: 2}
+  skyNightMat: {fileID: 2100000, guid: 8eb852fc12b8f06391e45e501f216b29, type: 2}
+  skyStormMat: {fileID: 2100000, guid: 6045b914b836420554366698fd1424e7, type: 2}
+  roadAsphaltMat: {fileID: 2100000, guid: 8e94aa4ba0d976e6b024cd068a73a078, type: 2}
+  dryAsphaltAlbedo: {fileID: 2800000, guid: 9ab86f12853695ff2a697fd40d02a225, type: 3}
+  wetAsphaltAlbedo: {fileID: 2800000, guid: 6969b37f4a8f26ed05968ebbdd0eb9ca, type: 3}
+  dryAsphaltMetGloss: {fileID: 2800000, guid: c48c7e63384f257c7ebc93172bd6dd47, type: 3}
+  wetAsphaltMetGloss: {fileID: 2800000, guid: a3c9ff8cfb56103359bf1f69401dc2a0, type: 3}
+  engineAudioSets:
+  - prefix: AfricaTwin
+    idle: {fileID: 8300000, guid: 08503030ef1f29bf217b47d37fba325a, type: 3}
+    low: {fileID: 8300000, guid: fa8d56bcde96cef998935cbce096d86e, type: 3}
+    mid: {fileID: 8300000, guid: ba685549d06ce97120c531afa41d87e1, type: 3}
+    high: {fileID: 8300000, guid: 761b61ebd46ec78f79cd81fd2abf29c8, type: 3}
+    revLimiter: {fileID: 8300000, guid: e7b2b3f5203e0c8aba9d95e68a2a35b8, type: 3}
+    decel: {fileID: 8300000, guid: a7b0bd41a27b9cb411a2eeaad6511ba0, type: 3}
+  - prefix: BMW_S1000
+    idle: {fileID: 8300000, guid: 13b0b57c2c2b6e5941ddd17c29c44101, type: 3}
+    low: {fileID: 8300000, guid: 65d2b649bd1e8b18756b126cd41b673b, type: 3}
+    mid: {fileID: 8300000, guid: 54d647d8beb83dfdb2be2652448184d0, type: 3}
+    high: {fileID: 8300000, guid: 765d9555d4c0afd17cd6c663891fcab9, type: 3}
+    revLimiter: {fileID: 8300000, guid: f5c6dadb55ccc543de0e52ea2e8c16f8, type: 3}
+    decel: {fileID: 8300000, guid: bbfa040692289294cb05ba7edaf4b82b, type: 3}
+  - prefix: Hornet600
+    idle: {fileID: 8300000, guid: c23de376d1b4463137b1ea5d4ea5d5d8, type: 3}
+    low: {fileID: 8300000, guid: 19159d4ba78180bf2aa739eb4de863da, type: 3}
+    mid: {fileID: 8300000, guid: c78a8774f37073c3a788c1c4e0aa9987, type: 3}
+    high: {fileID: 8300000, guid: 5b597e0ff02f3e9e35e23e420e2c3c1b, type: 3}
+    revLimiter: {fileID: 8300000, guid: 254972d9e6367dc22d00fae4dfd60b7a, type: 3}
+    decel: {fileID: 8300000, guid: 4453d2658b38f5283d8929f0f515d402, type: 3}
+  - prefix: Motorizada
+    idle: {fileID: 8300000, guid: f77ac931cd71a8ec87d7bfc1f96557a3, type: 3}
+    low: {fileID: 8300000, guid: d954e44b5a8071c159b76394fdb2b6f9, type: 3}
+    mid: {fileID: 8300000, guid: fb8fa1bbf0585d8f4d91b9ca6b5bfb07, type: 3}
+    high: {fileID: 8300000, guid: a2f4f8eb9be513cf3811dd7734c9dd59, type: 3}
+    revLimiter: {fileID: 8300000, guid: 8379fb4a14cdc2872f46fcea431cc713, type: 3}
+    decel: {fileID: 8300000, guid: 9b9c8c88e112dcdb5370d585a64194dc, type: 3}
+  - prefix: Mobilete
+    idle: {fileID: 8300000, guid: ffbd05e575606b62051ebf72a710dc5d, type: 3}
+    low: {fileID: 8300000, guid: 472458f86b2cc86f59d761b0a0b1ffe9, type: 3}
+    mid: {fileID: 8300000, guid: e33d5875ff19ef36eee512b7a9896296, type: 3}
+    high: {fileID: 8300000, guid: dd7a196d39eb83d168f24ab451d7d373, type: 3}
+    revLimiter: {fileID: 8300000, guid: a0ef17047704e99511b0ea58e3f22847, type: 3}
+    decel: {fileID: 8300000, guid: 44b2980e63fe92ba934bd98c8837511a, type: 3}
+  exhaustBackfires:
+  - {fileID: 8300000, guid: 28aa71d40ccd1d79b2586523480bc341, type: 3}
+  - {fileID: 8300000, guid: 396fd0b93c29b1c6f51a170c5a77c937, type: 3}
+  - {fileID: 8300000, guid: b49e1a868f8edfcc6fe6b8a2f4f714f1, type: 3}
+  tireAsphaltSkid: {fileID: 8300000, guid: cafe67c8c73811a4c0b0328aef25b066, type: 3}
+  tireDirtGravel: {fileID: 8300000, guid: ec02faebc4be9174dadd90d51dc826d5, type: 3}
+  bikeImpactCrash: {fileID: 8300000, guid: f8f06fdb0fb56b4ca3939245d6e9aafb, type: 3}
+  tailScrapeSparks: {fileID: 8300000, guid: 26d07eceb9d722b77ea7096f0dad10d4, type: 3}
+  policeSirenWail: {fileID: 8300000, guid: 4863af1266e4bfb3cdc6f1adbd560418, type: 3}
+  policeSirenYelp: {fileID: 8300000, guid: c153c547fff1992969940fd94a82b46b, type: 3}
+  policeRadioSquelch: {fileID: 8300000, guid: 0686b6e2cc8c758a327af8839d0da1bf, type: 3}
+  policeBustedSting: {fileID: 8300000, guid: 3ff092b907b6d80747d3534ad59af6ff, type: 3}
+  cityAmbienceDay: {fileID: 8300000, guid: d38ca0c6fcfc2ddfcbda5f5f6bbc9867, type: 3}
+  cityAmbienceNight: {fileID: 8300000, guid: d23c18c6e7fac4a083e14de39c073ecb, type: 3}
+  rainHeavyLoop: {fileID: 8300000, guid: 6b94dd101b5090dbc2ef229b1f448334, type: 3}
+  windSpeedLoop: {fileID: 8300000, guid: aa8fb4562d8be06051d6c39da02bf66a, type: 3}
+  thunderClap: {fileID: 8300000, guid: 8a96a794f68e556b6a5209d67d1be937, type: 3}
+  introWhoosh: {fileID: 8300000, guid: 90fe4a663add8c887bf80c9c87475c25, type: 3}
+  menuGarageTheme: {fileID: 8300000, guid: 677cee8326850a565fbfc9b296ee7c5f, type: 3}
+  uiClick: {fileID: 8300000, guid: 6e5808dda91b22c6c5a06cc4ee70c8c5, type: 3}
+  phoneNotification: {fileID: 8300000, guid: 5be66e534d37478ffee6f11fc9005e63, type: 3}

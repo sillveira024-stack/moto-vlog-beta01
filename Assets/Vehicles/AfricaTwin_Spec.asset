@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b33ba563382b2653ba612b13f8e4085, type: 3}
+  m_Name: AfricaTwin_Spec
+  m_EditorClassIdentifier: 
+  id: 0
+  displayName: Honda Africa Twin 1100
+  categoryLabel: Big Trail / Aventura
+  descriptionPtBr: Moto oficial do simulador MotoVlog Beta Brasil.
+  engineCc: 1084
+  horsePower: 102
+  maxSpeedKmh: 208
+  massKg: 226
+  peakTorqueNm: 86.7
+  engineForceN: 3250
+  brakeForceN: 4200
+  maxSteerAngle: 32
+  maxLeanAngle: 43
+  wheelieTorqueN: 2200
+  wheelieTargetAngle: 46
+  suspensionTravel: 0.22
+  suspensionSpring: 28000
+  suspensionDamper: 3200
+  maxRpm: 8500
+  idleRpm: 1400
+  gearCount: 6
+  dirtGripMultiplier: 0.96
+  prefabResourcePath: Vehicles/AfricaTwin
+  audioPrefix: AfricaTwin
